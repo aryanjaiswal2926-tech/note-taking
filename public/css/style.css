@@ -1,0 +1,39 @@
+
+/*new css*/
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.btn-black {
+    background-color: black;
+    color: white;
+}
+.illustration-box {
+    background-color: #f56262;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.illustration-icon {
+    width: 100%;
+    height: auto;
+}
+.write-section {
+    background-color: #ffedcc;
+    padding: 60px 0;
+}
+.hero-section {
+    padding: 60px 0;
+}
+.features-section {
+    padding: 60px 0;
+}
+.testimonial-section {
+    background-color: #f8f9fa;
+    padding: 60px 0;
+}
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+}
